@@ -1,35 +1,34 @@
 
-<div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=250&color=0:050510,40:312E81,75:7C3AED,100:06B6D4&text=PRAVINRAJ&fontSize=70&fontColor=FFFFFF&fontAlignY=38&desc=SOFTWARE%20DEVELOPER%20%7C%20IT%20STUDENT%20%7C%20OPEN%20SOURCE%20ENTHUSIAST&descSize=15&descAlignY=60&animation=fadeIn" width="100%"/>
+\<div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=21&duration=2500&pause=900&color=A78BFA&center=true&vCenter=true&width=750&lines=Building+Projects+That+Matter.;Learning.+Building.+Improving.;Exploring+Open+Source+One+PR+at+a+Time.;Turning+Ideas+Into+Working+Software." alt="Typing animation"/>
+\<img src="[https://capsule-render.vercel.app/api?type=waving&height=280&color=0:020617,25:1E1B4B,55:6D28D9,80:0891B2,100:020617&text=PRAVINRAJ&fontSize=76&fontColor=FFFFFF&fontAlignY=38&desc=SOFTWARE%20DEVELOPER%20IN%20THE%20MAKING%20%7C%20IT%20STUDENT&descSize=16&descAlignY=60&animation=fadeIn](https://capsule-render.vercel.app/api?type=waving\&height=280\&color=0:020617,25:1E1B4B,55:6D28D9,80:0891B2,100:020617\&text=PRAVINRAJ\&fontSize=76\&fontColor=FFFFFF\&fontAlignY=38\&desc=SOFTWARE%20DEVELOPER%20IN%20THE%20MAKING%20%7C%20IT%20STUDENT\&descSize=16\&descAlignY=60\&animation=fadeIn)" width="100%" alt="Pravinraj cyberpunk banner"/>
 
-<br/>
+\<img src="[https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=21&duration=2500&pause=800&color=67E8F9&center=true&vCenter=true&width=850&lines=BUILDING+PROJECTS+THAT+MATTER.;LEARNING.+BUILDING.+IMPROVING.;EXPLORING+OPEN+SOURCE+ONE+PR+AT+A+TIME.;TURNING+IDEAS+INTO+WORKING+SOFTWARE](https://readme-typing-svg.demolab.com?font=JetBrains+Mono\&weight=700\&size=21\&duration=2500\&pause=800\&color=67E8F9\&center=true\&vCenter=true\&width=850\&lines=BUILDING+PROJECTS+THAT+MATTER.;LEARNING.+BUILDING.+IMPROVING.;EXPLORING+OPEN+SOURCE+ONE+PR+AT+A+TIME.;TURNING+IDEAS+INTO+WORKING+SOFTWARE)." alt="Typing animation"/>
 
-<a href="https://github.com/pravinraj2007">
-<img src="https://img.shields.io/badge/GITHUB-PRAVINRAJ-7C3AED?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
+\<br/>
 
-<a href="https://github.com/pravinraj2007?tab=repositories">
-<img src="https://img.shields.io/badge/EXPLORE-MY%20PROJECTS-06B6D4?style=for-the-badge&logo=code&logoColor=white"/>
-</a>
+\<a href="[https://github.com/pravinraj2007](https://github.com/pravinraj2007)">\<img src="[https://img.shields.io/badge/GITHUB-PRAVINRAJ-8B5CF6?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GITHUB-PRAVINRAJ-8B5CF6?style=for-the-badge\&logo=github\&logoColor=white)"/>\</a>
+\<a href="[https://github.com/pravinraj2007?tab=repositories](https://github.com/pravinraj2007?tab=repositories)">\<img src="[https://img.shields.io/badge/EXPLORE-PROJECTS-06B6D4?style=for-the-badge&logo=rocket&logoColor=white](https://img.shields.io/badge/EXPLORE-PROJECTS-06B6D4?style=for-the-badge\&logo=rocket\&logoColor=white)"/>\</a>
+\<a href="[https://github.com/pravinraj2007?tab=stars](https://github.com/pravinraj2007?tab=stars)">\<img src="[https://img.shields.io/badge/STARRED-REPOSITORIES-F59E0B?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/STARRED-REPOSITORIES-F59E0B?style=for-the-badge\&logo=github\&logoColor=white)"/>\</a>
 
-<br/><br/>
+\<br/>\<br/>
 
-<img src="https://komarev.com/ghpvc/?username=pravinraj2007&style=for-the-badge&color=7C3AED&label=PROFILE+VIEWS"/>
+\<img src="[https://komarev.com/ghpvc/?username=pravinraj2007&style=for-the-badge&color=8B5CF6&label=PROFILE+VISITORS](https://komarev.com/ghpvc/?username=pravinraj2007\&style=for-the-badge\&color=8B5CF6\&label=PROFILE+VISITORS)" alt="Profile visitors"/>
 
-</div>
+\</div>
 
 ---
 
-<div align="center">
+\<div align="center">
 
-# 👨‍💻 WHO AM I?
+## 👨‍💻 ABOUT ME
 
-### An IT student passionate about software development and building real-world projects.
+### `Curiosity → Code → Creativity → Innovation`
 
-</div>
+**An Information Technology student passionate about software development and building practical projects.**
+
+\</div>
 
 ```yaml
 name: Pravinraj
@@ -38,152 +37,140 @@ focus:
   - Software Development
   - Java Programming
   - Full Stack Development
-  - Open Source Contributions
+  - Problem Solving
+  - Open Source
 
 currently:
-  - Building projects
-  - Improving problem-solving skills
-  - Exploring GitHub open source
+  - Building practical projects
+  - Improving programming fundamentals
+  - Exploring open source contributions
 
-goal: Become a skilled software developer
-mindset: Learn. Build. Improve. Repeat.
+philosophy: "Build. Learn. Improve. Repeat."
 ```
 
-- 🚀 Building practical projects to solve real-world problems
-- 💻 Exploring full-stack development and software engineering
-- 🌱 Learning new technologies and improving my coding skills
-- 🤝 Interested in meaningful open-source contributions
-- 🎯 Focused on creating useful, reliable, and maintainable software
+- 🚀 Building projects that solve practical problems.
+- 💻 Exploring software engineering and web development.
+- 🌱 Learning new technologies and strengthening coding skills.
+- 🤝 Interested in meaningful open-source contributions.
+- 🎯 Working towards becoming a skilled software developer.
 
 ---
 
-<div align="center">
+\<div align="center">
 
-# ⚡ TECH STACK
+## ⚡ TECHNOLOGY UNIVERSE
 
-### Technologies I'm learning and working with
+*Technologies I learn and explore*
 
-<br/>
+\<img src="[https://skillicons.dev/icons?i=java,python,c,js,html,css,react,nodejs,express,mongodb,mysql,git,github,vscode&theme=dark&perline=7](https://skillicons.dev/icons?i=java,python,c,js,html,css,react,nodejs,express,mongodb,mysql,git,github,vscode\&theme=dark\&perline=7)" alt="Technology stack"/>
 
-<img src="https://skillicons.dev/icons?i=java,python,c,js,html,css,react,nodejs,express,mongodb,mysql,git,github,vscode&theme=dark" alt="Tech Stack"/>
-
-<br/><br/>
-
-<img src="https://img.shields.io/badge/JAVA-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white"/>
-<img src="https://img.shields.io/badge/PYTHON-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
-<img src="https://img.shields.io/badge/REACT-20232A?style=for-the-badge&logo=react&logoColor=61DAFB"/>
-<img src="https://img.shields.io/badge/NODE.JS-339933?style=for-the-badge&logo=nodedotjs&logoColor=white"/>
-<img src="https://img.shields.io/badge/MONGODB-47A248?style=for-the-badge&logo=mongodb&logoColor=white"/>
-<img src="https://img.shields.io/badge/GIT-F05032?style=for-the-badge&logo=git&logoColor=white"/>
-
-</div>
+\</div>
 
 ---
 
-<div align="center">
+\<div align="center">
 
-# 🚀 FEATURED PROJECT
+## 🚀 FEATURED PROJECT
 
-## 💼 JOBTRACK
+### 💼 JOBTRACK
 
-### Your Career. Your Journey. Your Next Opportunity.
+**Your Career. Your Journey. Your Next Opportunity.**
 
-A job application management platform designed to help job seekers organize applications and manage their recruitment journey.
+A job application tracking project designed to help users organize applications and manage their recruitment journey.
 
-<a href="https://github.com/pravinraj2007/JOB-APPLICATION-TRACKER">
-<img src="https://img.shields.io/badge/VIEW%20PROJECT-7C3AED?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
+\<a href="[https://github.com/pravinraj2007/JOB-APPLICATION-TRACKER](https://github.com/pravinraj2007/JOB-APPLICATION-TRACKER)"> \<img src="[https://img.shields.io/badge/EXPLORE%20JOBTRACK-7C3AED?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/EXPLORE%20JOBTRACK-7C3AED?style=for-the-badge\&logo=github\&logoColor=white)"/> \</a> \<a href="[https://github.com/pravinraj2007/JOB-APPLICATION-TRACKER/stargazers](https://github.com/pravinraj2007/JOB-APPLICATION-TRACKER/stargazers)"> \<img src="[https://img.shields.io/badge/STAR%20THE%20PROJECT-F59E0B?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/STAR%20THE%20PROJECT-F59E0B?style=for-the-badge\&logo=github\&logoColor=white)"/> \</a>
 
-<a href="https://github.com/pravinraj2007/JOB-APPLICATION-TRACKER/stargazers">
-<img src="https://img.shields.io/badge/⭐%20STAR%20JOBTRACK-F59E0B?style=for-the-badge"/>
-</a>
-
-</div>
+\</div>
 
 ---
 
-<div align="center">
+\<div align="center">
 
-# 📊 GITHUB STATISTICS
+## 📊 GITHUB PERFORMANCE
 
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=pravinraj2007&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github&include_all_commits=true" alt="GitHub Stats"/>
+\<img width="49%" src="[https://github-readme-stats.vercel.app/api?username=pravinraj2007&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github&include_all_commits=true](https://github-readme-stats.vercel.app/api?username=pravinraj2007\&show_icons=true\&theme=tokyonight\&hide_border=true\&rank_icon=github\&include_all_commits=true)" alt="GitHub statistics"/>
+\<img width="49%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=pravinraj2007&layout=compact&theme=tokyonight&hide_border=true&langs_count=8](https://github-readme-stats.vercel.app/api/top-langs/?username=pravinraj2007\&layout=compact\&theme=tokyonight\&hide_border=true\&langs_count=8)" alt="Top languages"/>
 
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=pravinraj2007&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages"/>
+\<br/>\<br/>
 
-<br/><br/>
+\<img width="70%" src="[https://streak-stats.demolab.com?user=pravinraj2007&theme=tokyonight&hide_border=true&background=0D1117&ring=8B5CF6&fire=06B6D4&currStreakLabel=67E8F9](https://streak-stats.demolab.com?user=pravinraj2007\&theme=tokyonight\&hide_border=true\&background=0D1117\&ring=8B5CF6\&fire=06B6D4\&currStreakLabel=67E8F9)" alt="GitHub streak"/>
 
-<img src="https://streak-stats.demolab.com?user=pravinraj2007&theme=tokyonight&hide_border=true" alt="GitHub Streak"/>
+\<br/>\<br/>
 
-<br/><br/>
+\<img src="[https://github-profile-trophy.vercel.app/?username=pravinraj2007&theme=tokyonight&no-frame=true&no-bg=true&margin-w=8&row=1](https://github-profile-trophy.vercel.app/?username=pravinraj2007\&theme=tokyonight\&no-frame=true\&no-bg=true\&margin-w=8\&row=1)" width="100%" alt="GitHub trophies"/>
 
-<img src="https://github-profile-trophy.vercel.app/?username=pravinraj2007&theme=tokyonight&no-frame=true&no-bg=true&margin-w=8&row=1" width="100%" alt="GitHub Trophies"/>
-
-</div>
-
----
-
-<div align="center">
-
-# 🌱 OPEN SOURCE JOURNEY
-
-### Learning through collaboration. Growing through contribution.
-
-I believe open source is one of the best ways to learn software engineering, collaborate with developers, and improve real-world coding skills.
-
-- 🔍 Exploring beginner-friendly issues
-- 🛠️ Improving documentation and code quality
-- 🤝 Learning collaborative Git workflows
-- 🚀 Working toward meaningful merged pull requests
-
-<br/>
-
-<a href="https://github.com/pravinraj2007?tab=repositories">
-<img src="https://img.shields.io/badge/EXPLORE%20MY%20REPOSITORIES-6366F1?style=for-the-badge&logo=github"/>
-</a>
-
-</div>
+\</div>
 
 ---
 
-<div align="center">
+\<div align="center">
 
-# 🐍 CONTRIBUTION ACTIVITY
+## 🐍 CYBERPUNK CONTRIBUTION MATRIX
 
-<img src="https://raw.githubusercontent.com/pravinraj2007/pravinraj2007/output/github-contribution-grid-snake.svg" width="100%" alt="Contribution Snake Animation"/>
+### `EVERY COMMIT LIGHTS UP THE GRID`
 
-<sub>Contribution animation requires a GitHub Actions workflow to generate and publish the SVG.</sub>
+\<img src="[https://raw.githubusercontent.com/pravinraj2007/pravinraj2007/output/github-contribution-grid-snake.svg](https://raw.githubusercontent.com/pravinraj2007/pravinraj2007/output/github-contribution-grid-snake.svg)" width="100%" alt="Animated cyberpunk GitHub contribution snake"/>
 
-</div>
+\<sub>Generated automatically with GitHub Actions · Neon edition\</sub>
+
+\</div>
 
 ---
 
-<div align="center">
+\<div align="center">
 
-# 💡 MY DEVELOPER MINDSET
+## 🌍 OPEN SOURCE JOURNEY
+
+### Learn through collaboration. Grow through contribution.
+
+\</div>
+
+- 🔍 Exploring beginner-friendly issues.
+- 🛠️ Improving documentation and code quality.
+- 🤝 Learning collaborative Git workflows.
+- 📚 Understanding real-world codebases.
+- 🚀 Working towards meaningful merged pull requests.
+
+\<div align="center">
+
+\<a href="[https://github.com/pravinraj2007?tab=repositories](https://github.com/pravinraj2007?tab=repositories)"> \<img src="[https://img.shields.io/badge/EXPLORE%20MY%20REPOSITORIES-6366F1?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/EXPLORE%20MY%20REPOSITORIES-6366F1?style=for-the-badge\&logo=github\&logoColor=white)"/> \</a>
+
+\</div>
+
+---
+
+\<div align="center">
+
+## 🧠 DEVELOPER MINDSET
 
 ### Build things that matter.
 
 ### Write code that solves problems.
 
-### Keep learning. Keep improving.
+### Learn from every challenge.
 
-<br/>
+### Improve with every commit.
 
-<img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" alt="Developer Quote"/>
+\<br/>
 
-<br/><br/>
+\<img src="[https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight](https://quotes-github-readme.vercel.app/api?type=horizontal\&theme=tokyonight)" alt="Developer quote"/>
 
-# 🤝 LET'S CONNECT
+\</div>
 
-<a href="https://github.com/pravinraj2007">
-<img src="https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
+---
 
-<br/><br/>
+\<div align="center">
 
-### Thanks for visiting my profile! ⭐
+## 🤝 LET'S CONNECT
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=140&color=0:06B6D4,50:312E81,100:050510&section=footer" width="100%"/>
+\<a href="[https://github.com/pravinraj2007](https://github.com/pravinraj2007)"> \<img src="[https://img.shields.io/badge/GITHUB-FOLLOW%20MY%20JOURNEY-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GITHUB-FOLLOW%20MY%20JOURNEY-181717?style=for-the-badge\&logo=github\&logoColor=white)"/> \</a>
 
-</div>
+\<br/>\<br/>
 
+**⭐ Thanks for visiting my GitHub profile!**
+
+`The best code is the code that makes a difference.`
+
+\<img src="[https://capsule-render.vercel.app/api?type=waving&height=150&color=0:020617,40:0891B2,75:6D28D9,100:020617&section=footer](https://capsule-render.vercel.app/api?type=waving\&height=150\&color=0:020617,40:0891B2,75:6D28D9,100:020617\&section=footer)" width="100%" alt="Footer banner"/>
+
+\</div>
