@@ -1,0 +1,38 @@
+
+name: Generate Cyberpunk Contribution Snake
+
+on:
+  schedule:
+    - cron: "0 */12 * * *"
+
+  workflow_dispatch:
+
+  push:
+    branches:
+      - main
+    paths:
+      - ".github/workflows/snake.yml"
+
+permissions:
+  contents: write
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+
+    steps:
+      - name: Generate contribution snake
+        uses: Platane/snk@v3
+        with:
+          github_user_name: pravinraj2007
+          outputs: |
+            dist/github-contribution-grid-snake.svg?palette=github-dark&color_snake=%2300E5FF&color_dots=%230B1020%231E1B4B%236D28D9%23A855F7%2322D3EE
+
+      - name: Publish snake animation
+        uses: peaceiris/actions-gh-pages@v4
+        with:
+          github_token: ${{ secrets.GITHUB_TOKEN }}
+          publish_branch: output
+          publish_dir: dist
+          commit_message: "Update cyberpunk contribution snake"
